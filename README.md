@@ -1,7 +1,1 @@
-My name is Surabhi.
-I'm doing engineering in kls vdit.
-I'm in my third year.
-I'm from CSE(AI & ML) branch.
-Our branch HOD is Dr.Poornima Raikar
-College principal is Dr.V.A.Kulkarni
-My benchmate is Ms.Apoorva Ankalagi
+Engineering student passionate about Artificial Intelligence and Machine Learning. I enjoy building practical solutions, learning new technologies, and contributing to open-source projects while continuously expanding my skills.
